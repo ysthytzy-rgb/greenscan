@@ -32,6 +32,46 @@ html[data-theme="dark"] .nav-links button:hover{background:var(--mint)}
 @media(max-width:850px){.plant-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr .45fr}.detail-hero{grid-template-columns:1fr 1fr}.detail-photo,.detail-emoji{min-height:280px}}
 @media(max-width:590px){.nav-inner{align-items:flex-start;flex-direction:column;padding:12px 16px}.nav-links{width:100%}.nav-links button{padding:7px 10px}main{padding:17px 14px 40px}.hero{grid-template-columns:1fr;padding:25px}.hero-art{font-size:6rem;grid-row:1}.plant-grid{grid-template-columns:1fr}.plant-image,.plant-emoji{height:210px}.section-head{align-items:flex-start;flex-direction:column}.search-row{flex-direction:column}.detail-hero{grid-template-columns:1fr}.detail-photo,.detail-emoji{height:245px;min-height:245px}.detail-title{padding:23px}.qr-panel{width:100%}.qr-panel small{max-width:none}}
 .photo-source{margin:0 0 10px;font-size:.82rem}.photo-source a{color:#176b45;font-weight:700;text-decoration:none}.photo-source a:hover{text-decoration:underline}
+
+/* GREENSCAN MODERN BOTANICAL PREMIUM */
+:root{--green:#145c43;--green2:#27845f;--mint:#e8f2e9;--ink:#19372c;--muted:#718176;--paper:#f7f6ef;--line:#e5e4d8;--shadow:0 18px 48px rgba(31,57,42,.09);--card:#fffefa;--soft:#f8f8f1;--body-text:#56675b;--hero-text:#e8f0e8;--nav-bg:rgba(250,250,244,.91);--footer-bg:#f1f2e9}
+body{background:radial-gradient(ellipse at 8% 12%,rgba(211,228,207,.42),transparent 31%),radial-gradient(ellipse at 95% 48%,rgba(232,224,190,.25),transparent 27%),var(--paper);font-family:Inter,"Segoe UI",Arial,sans-serif}
+.navbar{background:var(--nav-bg);backdrop-filter:blur(18px);border-bottom:1px solid rgba(220,225,211,.8);box-shadow:0 5px 24px rgba(32,55,39,.035)}
+.nav-inner{max-width:1240px;padding-top:13px;padding-bottom:13px}.brand{letter-spacing:-.7px}.brand-mark{background:linear-gradient(145deg,#e5f0df,#f5f1df);border:1px solid #d9e5d4;box-shadow:0 7px 18px rgba(35,87,57,.09)}
+.nav-links button{border-radius:999px;padding:10px 15px;transition:.22s ease}.nav-links button:hover{transform:translateY(-2px)}
+main{max-width:1240px;padding-top:30px}
+.hero{position:relative;isolation:isolate;min-height:390px;padding:clamp(30px,6vw,76px);border:1px solid rgba(210,226,207,.8);border-radius:34px;background:radial-gradient(circle at 82% 15%,rgba(197,220,181,.24),transparent 25%),linear-gradient(115deg,#173f31 0%,#205b43 57%,#397653 100%);box-shadow:0 25px 65px rgba(26,69,47,.17);color:#fff}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(239,242,217,.17);border-radius:50%;pointer-events:none}.hero:before{width:330px;height:330px;right:7%;top:-145px}.hero:after{width:220px;height:220px;right:2%;bottom:-130px}
+.hero .eyebrow{color:#f0e8c8;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(8px)}
+.hero h1{max-width:720px;color:#fffdf3;font-size:clamp(2.45rem,5.4vw,4.65rem);line-height:1.04;letter-spacing:-2.4px;font-weight:900}.hero p{max-width:650px;color:rgba(245,249,239,.83);line-height:1.85}
+.hero-art{font-size:clamp(8rem,18vw,14rem);filter:drop-shadow(0 22px 20px rgba(0,0,0,.2));animation:gsFloat 5s ease-in-out infinite}
+@keyframes gsFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-13px) rotate(2deg)}}
+.btn{border-radius:999px;padding:12px 19px}.btn-primary{color:#173e2e;background:linear-gradient(135deg,#e8d9a9,#f4e9c7);box-shadow:0 8px 22px rgba(0,0,0,.12)}.btn-primary:hover{background:#fff0c9;transform:translateY(-3px)}.btn-light{background:#e9f0e5;color:#1b6044}.btn-light:hover{background:#dce9d8;transform:translateY(-2px)}.btn-outline{border-radius:999px}
+.section-head{margin:48px 0 21px}.section-head h2{font-size:clamp(1.55rem,3vw,2.15rem);letter-spacing:-.8px;font-weight:900}.section-head p{color:#788579}
+.search-row{margin-bottom:22px}.search-box input{min-height:54px;border-radius:999px;padding:15px 22px;background:rgba(255,254,250,.92);border:1px solid #e0e4d8;box-shadow:0 6px 20px rgba(30,60,40,.035)}.search-box input:focus{border-color:#6c9b78;box-shadow:0 0 0 4px rgba(83,143,99,.13)}
+.plant-grid{gap:23px}.plant-card{border:1px solid #e8e8dd;border-radius:24px;background:var(--card);box-shadow:0 9px 28px rgba(37,61,42,.055);transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}.plant-card:hover{transform:translateY(-7px);border-color:#cbdcc9;box-shadow:0 20px 42px rgba(37,61,42,.12)}
+.plant-image,.plant-emoji{height:215px}.plant-image{transition:transform .55s ease}.plant-card:hover .plant-image{transform:scale(1.045)}.plant-body{padding:20px 21px 22px;gap:8px}.plant-body h3{font-size:1.16rem;font-weight:850;letter-spacing:-.3px}.scientific{color:#6f8a72}.plant-body p{line-height:1.75;color:#637266}.qr-thumb{border-radius:10px;background:white;padding:3px}
+.detail-wrap{max-width:1080px}.back-line{margin:8px 0 20px}.detail-card{border-radius:28px;border:1px solid #e5e7dc;box-shadow:0 20px 55px rgba(34,58,39,.09)}.detail-hero{background:linear-gradient(120deg,#e8efe2,#f7f5e9)}.detail-photo{min-height:390px;max-height:490px}.detail-title{padding:clamp(25px,4.5vw,52px)}.detail-title h1{color:#194b37;font-size:clamp(2.1rem,4.2vw,3.45rem);font-weight:900;letter-spacing:-1.5px}.detail-title .latin{color:#538267!important;font-size:1.05rem}.detail-content{padding:clamp(20px,4vw,42px)}
+.info-box{background:linear-gradient(135deg,#fffefa,#f8f8f0);border:1px solid #e9e9dd;border-radius:20px;padding:23px 25px;box-shadow:0 6px 19px rgba(37,61,42,.035);transition:transform .22s ease,box-shadow .22s ease}.info-box:hover{transform:translateY(-2px);box-shadow:0 12px 25px rgba(37,61,42,.07)}.info-box h3{color:#286648;font-weight:850}.info-box p,.info-box ul{line-height:1.85;color:#5d6c60}
+.detail-bottom{padding-bottom:34px}.qr-panel{border-radius:18px;background:#f4f5eb;border-color:#e3e5d8}
+.about-panel{border-radius:26px;border:1px solid #e7e8dc;background:var(--card);box-shadow:var(--shadow);line-height:1.9}.about-panel h1{color:#1b6044;font-weight:900}
+.footer{margin-top:20px;padding:34px 20px;background:var(--footer-bg);border-top:1px solid #e4e5d9;line-height:1.9}.footer strong{color:#246747}.empty{border-radius:22px;background:var(--card)}.toast{border-radius:999px}
+html[data-theme="dark"]{--green:#91d4a8;--green2:#69bd89;--mint:#20382b;--ink:#e7f0e7;--muted:#a8b8a9;--paper:#111a15;--line:#304438;--card:#19271e;--soft:#1e3024;--body-text:#c4d2c5;--hero-text:#e3eee3;--nav-bg:rgba(17,29,22,.94);--footer-bg:#111d16}
+html[data-theme="dark"] body{background:radial-gradient(ellipse at 8% 12%,rgba(36,71,48,.28),transparent 31%),var(--paper)}
+html[data-theme="dark"] .hero{background:radial-gradient(circle at 82% 15%,rgba(92,130,79,.22),transparent 25%),linear-gradient(115deg,#132e23,#1b4935 58%,#28563d);border-color:#355b43}
+html[data-theme="dark"] .hero h1{color:#f0f4e9}html[data-theme="dark"] .hero p{color:#d0dfd0}
+html[data-theme="dark"] .section-head p,html[data-theme="dark"] .plant-body p,html[data-theme="dark"] .info-box p,html[data-theme="dark"] .info-box ul{color:#c0d0c2}
+html[data-theme="dark"] .plant-card,html[data-theme="dark"] .detail-card,html[data-theme="dark"] .about-panel,html[data-theme="dark"] .empty{background:var(--card);border-color:#304438}
+html[data-theme="dark"] .detail-hero{background:linear-gradient(120deg,#20382b,#19271e)}html[data-theme="dark"] .detail-title h1,html[data-theme="dark"] .about-panel h1{color:#d9f0df}
+html[data-theme="dark"] .detail-content{background:var(--card)}html[data-theme="dark"] .info-box{background:linear-gradient(135deg,#1c2d22,#203328);border-color:#344b39}
+html[data-theme="dark"] .info-box h3{color:#9bd5a9}html[data-theme="dark"] .qr-panel{background:#203328;border-color:#3a5540}
+html[data-theme="dark"] .footer{background:var(--footer-bg);border-color:#304438}html[data-theme="dark"] .footer strong{color:#a5d9ae}
+html[data-theme="dark"] .search-box input{background:#19271e;color:#e7f0e7;border-color:#304438}html[data-theme="dark"] .btn-light{background:#263d2d;color:#c7e8ce}
+html[data-theme="dark"] .btn-outline{background:#19271e;color:#a9dcb5;border-color:#3a5540}html[data-theme="dark"] .nav-links button{color:var(--ink)}
+@media(max-width:850px){.hero{min-height:330px}.detail-photo{min-height:300px}}
+@media(max-width:590px){main{padding:17px 14px 42px}.hero{border-radius:25px;padding:26px 23px}.hero h1{font-size:2.45rem;letter-spacing:-1.5px}.hero-art{font-size:6.2rem}.plant-grid{gap:17px}.plant-image,.plant-emoji{height:225px}.detail-card{border-radius:22px}.detail-title{padding:25px}.detail-content{padding:17px}.info-box{padding:19px}}
+@media(prefers-reduced-motion:reduce){.hero-art{animation:none}*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
 </style>
 </head>
 <body>
@@ -47,8 +87,9 @@ html[data-theme="dark"] .nav-links button:hover{background:var(--mint)}
 <section id="aboutPage" class="hidden"><div class="back-line"><button class="btn btn-light" onclick="kembaliKeMenu()">← Kembali ke Menu</button></div><div class="about-panel"><span class="eyebrow">Tentang proyek</span><h1>🌿 GreenScan</h1><p>GreenScan adalah halaman edukasi tumbuhan yang membantu pengunjung mengenal nama, ciri, manfaat, dan cara perawatan tanaman. Setiap tumbuhan memiliki tautan dan QR code sendiri agar informasinya dapat dibuka langsung.</p><h3>Bagaimana cara menggunakan QR code?</h3><ol><li>Terbitkan website ini di GitHub Pages atau hosting publik.</li><li>Buka halaman menu dan cari tumbuhan yang diinginkan.</li><li>Pindai QR code menggunakan kamera ponsel.</li><li>Halaman akan langsung membuka detail tumbuhan yang dipilih.</li></ol><p><strong>Catatan:</strong> beberapa nama lokal dapat merujuk pada tanaman berbeda. Pastikan identifikasi jenis tumbuhan sesuai tanaman asli di sekolah atau lingkunganmu.</p></div></section>
 </main>
 <footer class="footer">
-  Dibuat untuk edukasi lingkungan · <strong>GreenScanEmHa 🪴</strong> · <span id="year"></span><br>
-  <small style="opacity: 0.8; margin-top: 4px; display: inline-block;">Proyek Akhir Prakerin 2026 <strong>Yesti Oktavia Ningrum</strong></small>
+  <strong>GreenScanEmHa 🌿</strong> · Ensiklopedia Digital Tumbuhan · <span id="year"></span><br>
+  <small style="opacity: 0.85; margin-top: 5px; display: inline-block;">SMK Miftahul Hikmah · Karang Sukorejo, Parengan, Tuban</small><br>
+  <small style="opacity: 0.85; display: inline-block;">Projek Akhir Prakerin 2026 · <strong>Yesti Oktavia Ningrum</strong></small>
 </footer>
 <div id="toast" class="toast hidden" role="status"></div>
 <script>
@@ -73,7 +114,7 @@ const tumbuhan = [
 ,{id:'sambang-darah',nama:'Sambang Darah',ilmiah:'Excoecaria cochinchinensis',emoji:'🍃',sumberFoto:'https://www.socfindoconservation.co.id/plant/654',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Excoecaria%20cochinchinensis%20in%20China.jpg?width=900',deskripsi:'Sambang darah adalah tanaman hias perdu yang dikenal karena warna daun bagian bawahnya yang merah keunguan pada banyak varietas.',ciri:['Daun berbentuk lonjong dengan tepi agak bergerigi.','Bagian atas daun biasanya hijau, sedangkan bagian bawah dapat merah atau ungu.','Tumbuh sebagai perdu dan cocok ditanam di taman tropis.'],manfaat:'Umumnya dimanfaatkan sebagai tanaman hias untuk memperindah taman dan pekarangan.',perawatan:'Tempatkan di area terang dengan sinar matahari pagi atau cahaya tersaring, gunakan media subur yang tidak becek, dan siram saat permukaan tanah mulai mengering.',keamanan:'Getah sambang darah dapat mengiritasi kulit dan mata serta berbahaya jika tertelan. Jangan dimakan, hindari kontak dengan getah, dan cuci tangan setelah merawatnya.'}
 ,{id:'dracaena-putih',nama:'Dracaena Putih',ilmiah:'Dracaena spp. (jenis perlu dikonfirmasi)',emoji:'🪴',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Starr%20071024-0143%20Dracaena%20fragrans.jpg?width=900',deskripsi:'Dracaena putih adalah nama umum yang dapat merujuk pada beberapa dracaena hias dengan garis atau corak putih pada daun. Jenis tepatnya perlu dicocokkan dengan tanaman asli.',ciri:['Daun panjang berbentuk pita atau tombak, bergantung jenisnya.','Daun dapat memiliki garis hijau muda, krem, atau putih.','Sering dipelihara sebagai tanaman hias di pot.'],manfaat:'Digunakan sebagai tanaman hias dalam ruangan atau area teduh yang terang.',perawatan:'Letakkan di tempat bercahaya terang tidak langsung, gunakan media yang memiliki drainase baik, dan siram ketika bagian atas media mulai mengering. Hindari genangan air.',catatan:'Nama “Dracaena Putih” belum cukup spesifik untuk memastikan spesies atau kultivarnya. Cocokkan foto daun dan batang tanaman asli sebelum menetapkan nama ilmiah.'}
 ,{id:'pohon-pule',nama:'Pohon Pule',ilmiah:'Alstonia scholaris',emoji:'🌳',sumberFoto:'https://www.facebook.com/hutanairlingkungan/posts/pohon-pule-penyejuk-penenang-dan-penjaga-keseimbangan-alampohon-pule-alstonia-sc/1286042480198093/',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Alstonia%20scholaris.jpg?width=900',deskripsi:'Pohon pule adalah pohon tropis yang dapat tumbuh tinggi dan memiliki tajuk rindang. Pohon ini dikenal dengan daun yang tumbuh berkarang pada cabang serta bunga kecil berwarna putih kehijauan.',ciri:['Batang berkayu dan dapat tumbuh tinggi.','Daun berbentuk lonjong, biasanya berkumpul melingkar pada ruas cabang.','Bunga kecil berwarna putih kehijauan dan dapat beraroma.'],manfaat:'Sering ditanam sebagai pohon peneduh dan penghijauan. Pemanfaatan bagian tanaman untuk obat tradisional perlu kehati-hatian dan saran tenaga ahli.',perawatan:'Tanam di area yang cukup luas dengan sinar matahari, gunakan tanah berdrainase baik, siram secara teratur ketika masih muda, dan beri ruang agar tajuk dapat berkembang.',catatan:'Nama pule umumnya merujuk pada Alstonia scholaris, tetapi pastikan ciri daun dan batang tanaman asli sebelum memastikan identifikasi.'}
-,{id:'pohon-cabai',nama:'Pohon Cabai',ilmiah:'Capsicum annuum (identifikasi awal)',emoji:'🌶️',sumberFoto:'https://commons.wikimedia.org/wiki/File:Chilli_pepper_plant.jpg',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Chilli%20pepper%20plant.jpg?width=900',deskripsi:'Cabai merupakan tanaman yang umumnya tumbuh sebagai herba atau perdu kecil bercabang, bukan pohon berkayu besar. Tanaman ini menghasilkan buah dengan bentuk, ukuran, dan tingkat kepedasan yang beragam.',ciri:['Batang tumbuh tegak dan bercabang.','Daunnya tunggal, berwarna hijau, dan umumnya berbentuk oval atau meruncing.','Bunganya kecil berwarna putih; buahnya dapat berwarna hijau saat muda lalu merah, oranye, atau warna lain ketika matang.'],manfaat:'Buah cabai digunakan sebagai bumbu masakan untuk memberikan rasa pedas dan aroma. Cabai juga mengandung vitamin, termasuk vitamin C, dengan kandungan yang berbeda menurut jenis dan tingkat kematangan.',perawatan:'Tanam di tempat yang mendapat sinar matahari cukup. Gunakan tanah gembur dan subur dengan drainase baik, siram secukupnya secara teratur tanpa membuat tanah tergenang, berikan kompos, dan periksa daun serta buah secara berkala.',catatan:'Nama “cabai” mencakup beberapa jenis dalam genus Capsicum. Capsicum annuum digunakan sebagai identifikasi awal; pastikan jenis cabai di sekolah dengan mencocokkan bentuk tanaman dan buahnya.'}
+,{id:'pohon-cabai',nama:'Pohon Cabai',ilmiah:'Capsicum annuum (identifikasi awal)',emoji:'🌶️',sumberFoto:'https://commons.wikimedia.org/wiki/File:Chilli_pepper_plant.jpg',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Chilli_pepper_plant.jpg?width=900',deskripsi:'Cabai merupakan tanaman yang umumnya tumbuh sebagai herba atau perdu kecil bercabang, bukan pohon berkayu besar. Tanaman ini menghasilkan buah dengan bentuk, ukuran, dan tingkat kepedasan yang beragam.',ciri:['Batang tumbuh tegak dan bercabang.','Daunnya tunggal, berwarna hijau, dan umumnya berbentuk oval atau meruncing.','Bunganya kecil berwarna putih; buahnya dapat berwarna hijau saat muda lalu merah, oranye, atau warna lain ketika matang.'],manfaat:'Buah cabai digunakan sebagai bumbu masakan untuk memberikan rasa pedas dan aroma. Cabai juga mengandung vitamin, termasuk vitamin C, dengan kandungan yang berbeda menurut jenis dan tingkat kematangan.',perawatan:'Tanam di tempat yang mendapat sinar matahari cukup. Gunakan tanah gembur dan subur dengan drainase baik, siram secukupnya secara teratur tanpa membuat tanah tergenang, berikan kompos, dan periksa daun serta buah secara berkala.',catatan:'Nama “cabai” mencakup beberapa jenis dalam genus Capsicum. Capsicum annuum digunakan sebagai identifikasi awal; pastikan jenis cabai di sekolah dengan mencocokkan bentuk tanaman dan buahnya.'}
 ,{id:'taiwan-beauty',nama:'Bunga Taiwan Beauty (Taiwan Ungu)',ilmiah:'Cuphea hyssopifolia',emoji:'💜',sumberFoto:'https://commons.wikimedia.org/wiki/File:Taiwan_beauty_(Cuphea_hyssopifolia).jpg',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Taiwan%20beauty%20%28Cuphea%20hyssopifolia%29.jpg?width=900',deskripsi:'Taiwan Beauty atau Bunga Taiwan Ungu adalah tanaman hias berupa semak kecil yang selalu hijau. Tanaman ini memiliki daun mungil dan bunga kecil yang dapat berwarna ungu, merah muda, atau putih.',ciri:['Tumbuh rimbun dengan banyak cabang kecil.','Daunnya kecil, hijau, dan berbentuk lonjong hingga lanset.','Bunganya berukuran kecil dan muncul di antara daun, umumnya berwarna ungu atau merah muda.'],manfaat:'Digunakan sebagai tanaman hias, tanaman pembatas taman, dan penutup tanah karena pertumbuhannya yang rimbun serta bunganya yang menarik.',perawatan:'Dapat ditanam di tempat yang mendapat sinar matahari penuh hingga setengah teduh. Gunakan media tanam subur dengan drainase baik, jaga tanah tetap lembap tetapi tidak becek, dan pangkas ringan untuk mempertahankan bentuk yang rapi.',catatan:'Taiwan Beauty dikenal dengan nama ilmiah Cuphea hyssopifolia dan juga disebut Mexican heather atau false heather.'}
 
 ];
@@ -85,7 +126,28 @@ function imageMarkup(item,cls='plant-image'){return `<img class="${cls}" src="${
 function renderMenu(list=tumbuhan){$('plantGrid').innerHTML=list.map(t=>`<article class="plant-card">${imageMarkup(t)}<div class="plant-body"><h3>${esc(t.nama)}</h3><div class="scientific">${esc(t.ilmiah)}</div><p>${esc(t.deskripsi)}</p>${t.sumberFoto?`<p class="photo-source"><a href="${esc(t.sumberFoto)}" target="_blank" rel="noopener noreferrer">Lihat sumber foto ↗</a></p>`:''}<div class="card-actions"><button class="btn btn-primary" onclick="bukaDetail('${t.id}')">Lihat Detail</button><button class="btn btn-light" onclick="tampilkanQR('${t.id}')">QR Code</button><img class="qr-thumb" src="${qrUrl(urlTumbuhan(t),100)}" alt="QR ${esc(t.nama)}" loading="lazy"></div></div></article>`).join('');$('plantCount').textContent=`Menampilkan ${list.length} dari ${tumbuhan.length} tumbuhan`;$('emptySearch').classList.toggle('hidden',list.length!==0);}
 function cariTumbuhan(){const q=$('searchInput').value.trim().toLocaleLowerCase('id');renderMenu(tumbuhan.filter(t=>[t.nama,t.ilmiah,t.deskripsi].join(' ').toLocaleLowerCase('id').includes(q)));}
 function resetPencarian(){$('searchInput').value='';renderMenu();$('searchInput').focus();}
-function fokusPencarian() {kembaliKeMenu();setTimeout(()=>$('searchInput').focus(),0);}
+function fokusPencarian(){
+  kembaliKeMenu();
+  setTimeout(()=>{
+    const input=$('searchInput');
+    if(input){
+      input.scrollIntoView({behavior:'smooth',block:'center'});
+      input.focus();
+    }
+  },60);
+}
+function fokusPencarianLain(){
+  kembaliKeMenu();
+  const input=$('searchInput');
+  if(input){
+    input.value='';
+    renderMenu();
+    setTimeout(()=>{
+      input.scrollIntoView({behavior:'smooth',block:'center'});
+      input.focus();
+    },60);
+  }
+}
 function tampilkanHalaman(name){$('menuPage').classList.toggle('hidden',name!=='menu');$('detailPage').classList.toggle('hidden',name!=='detail');$('aboutPage').classList.toggle('hidden',name!=='about');window.scrollTo({top:0,behavior:'smooth'});}
 function bukaDetail(id,updateHistory=true){const t=tumbuhan.find(item=>item.id===id);if(!t){kembaliKeMenu();return;}
 tampilkanHalaman('detail');
@@ -233,7 +295,13 @@ function cetakQR(id){
 }
 
 function bukaTentang(){tampilkanHalaman('about');history.pushState({page:'about'},'','?tentang=1');}
-function kembaliKeMenu(updateHistory=true){tampilkanHalaman('menu');if(updateHistory){const url=new URL(window.location.href);url.search='';url.hash='';history.pushState({page:'menu'},'',url.href);}}
+function kembaliKeMenu(updateHistory=true){
+  if(!$('plantGrid').innerHTML.trim()){
+    renderMenu();
+  }
+  tampilkanHalaman('menu');
+  if(updateHistory){const url=new URL(window.location.href);url.search='';url.hash='';history.pushState({page:'menu'},'',url.href);}
+}
 function toggleTema(){const isDark=document.documentElement.getAttribute('data-theme')==='dark';const nextTheme=isDark?'light':'dark';document.documentElement.setAttribute('data-theme',nextTheme);localStorage.setItem('greenscan_theme',nextTheme);updateThemeButton(nextTheme);showToast(nextTheme==='dark'?'🌙 Mode gelap diaktifkan':'☀️ Mode terang diaktifkan');}
 function updateThemeButton(theme){const btn=$('themeToggle');if(!btn)return;const isDark=theme==='dark';btn.textContent=isDark?'☀️ Mode Terang':'🌙 Mode Gelap';btn.setAttribute('aria-label',isDark?'Aktifkan mode terang':'Aktifkan mode gelap');}
 function showToast(text){const t=$('toast');t.textContent=text;t.classList.remove('hidden');clearTimeout(window._toastTimer);window._toastTimer=setTimeout(()=>t.classList.add('hidden'),2600);}
@@ -243,3 +311,4 @@ window.addEventListener('DOMContentLoaded',()=>{inisialisasiTema();$('year').tex
 </script>
 </body>
 </html>
+```[cite: 1]
