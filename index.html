@@ -7,7 +7,20 @@
 <title>GreenScan | Jelajahi Dunia Tumbuhan</title>
 <style>
 :root{color-scheme:light;--green:#176b45;--green2:#2e8b57;--mint:#e9f7ee;--ink:#18352a;--muted:#61766a;--paper:#f6faf6;--white:#fff;--line:#dce9df;--shadow:0 12px 35px #153c2512;--card:#fff;--soft:#fcfefc;--body-text:#53695c;--hero-text:#486453;--nav-bg:#ffffffed;--footer-bg:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}button,input{font:inherit}button{cursor:pointer}.navbar{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav-inner{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px;font-size:1.3rem;font-weight:900;color:var(--green);text-decoration:none}.brand-mark{display:grid;place-items:center;width:42px;height:42px;background:var(--mint);border-radius:14px;font-size:24px}.nav-links{display:flex;gap:8px;flex-wrap:wrap}.nav-links button{border:0;background:transparent;color:var(--ink);padding:9px 13px;border-radius:10px;font-weight:700}.nav-links button:hover{background:var(--mint);color:var(--green)}main{max-width:1180px;margin:auto;padding:26px 22px 60px}.hero{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:25px;padding:clamp(28px,5vw,58px);border-radius:28px;background:linear-gradient(125deg,#e3f5e8,#f5fbef 65%,#d7efdf);overflow:hidden}.eyebrow{display:inline-block;background:#fff;padding:7px 12px;border-radius:999px;color:var(--green);font-size:.82rem;font-weight:800}.hero h1{font-size:clamp(2.1rem,5vw,4rem);line-height:1.08;letter-spacing:-1.5px;margin:17px 0}.hero p{max-width:620px;color:#486453;font-size:1.06rem}.hero-art{text-align:center;font-size:clamp(7rem,18vw,13rem);filter:drop-shadow(0 18px 12px #1b563025)}.btn{border:0;border-radius:12px;padding:11px 17px;font-weight:800;transition:.2s}.btn-primary{background:var(--green);color:white}.btn-primary:hover{background:#105637;transform:translateY(-1px)}.btn-light{background:var(--mint);color:var(--green)}.btn-outline{background:#fff;border:1px solid var(--line);color:var(--green)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:34px 0 18px}.section-head h2{margin:0;font-size:clamp(1.5rem,3vw,2rem)}.section-head p{margin:4px 0 0;color:var(--muted)}.search-row{display:flex;gap:10px;margin-bottom:18px}.search-box{flex:1;position:relative}.search-box input{width:100%;border:1px solid var(--line);background:white;border-radius:13px;padding:14px 15px;outline:none}.search-box input:focus{border-color:var(--green2);box-shadow:0 0 0 3px #2e8b5718}.count{color:var(--muted);font-size:.9rem;margin:0 0 14px}.plant-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.plant-card{background:white;border:1px solid var(--line);border-radius:19px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0;transition:transform .2s,box-shadow .2s}.plant-card:hover{transform:translateY(-4px);box-shadow:0 18px 38px #153c251b}.plant-image{height:190px;width:100%;object-fit:cover;background:var(--mint);display:block}.plant-emoji{height:190px;display:grid;place-items:center;font-size:5rem;background:linear-gradient(135deg,#e5f5e8,#f8f6df)}.plant-body{padding:17px;display:flex;flex-direction:column;gap:7px;flex:1}.plant-body h3{margin:0;font-size:1.13rem}.scientific{color:var(--muted);font-size:.9rem;font-style:italic}.plant-body p{margin:2px 0 12px;color:#53695c;font-size:.93rem;flex:1}.card-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.card-actions .btn{padding:9px 12px;font-size:.88rem}.qr-thumb{width:48px;height:48px;object-fit:contain;border:1px solid var(--line);border-radius:8px;margin-left:auto}.detail-wrap{max-width:1000px;margin:0 auto}.back-line{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:5px 0 18px}.detail-card{background:white;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}.detail-hero{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;background:linear-gradient(130deg,#e6f5e9,#fbfdf8)}.detail-photo{width:100%;height:100%;min-height:310px;max-height:450px;object-fit:cover;background:var(--mint)}.detail-emoji{display:grid;place-items:center;min-height:310px;font-size:9rem}.detail-title{padding:clamp(22px,4vw,40px);align-self:center}.detail-title h1{font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:10px 0}.detail-title p{color:var(--muted)}.latin{font-style:italic;color:var(--green)!important;font-weight:700}.detail-content{padding:clamp(18px,4vw,35px)}.info-box{padding:20px;margin:0 0 16px;border:1px solid var(--line);border-radius:16px;background:#fcfefc}.info-box h3{margin:0 0 8px;color:var(--green);font-size:1.08rem}.info-box p{margin:0;color:#4e6456}.info-box ul{margin:8px 0 0;padding-left:22px;color:#4e6456}.detail-bottom{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding:0 clamp(18px,4vw,35px) 28px}.qr-panel{display:flex;align-items:center;gap:13px;padding:10px 14px;border:1px solid var(--line);border-radius:14px}.qr-panel img{width:95px;height:95px;object-fit:contain}.qr-panel small{display:block;color:var(--muted);max-width:200px}.empty{text-align:center;padding:40px 20px;background:white;border:1px dashed var(--line);border-radius:18px;color:var(--muted)}.about-panel{background:white;border:1px solid var(--line);padding:clamp(22px,4vw,40px);border-radius:22px}.about-panel h1{margin-top:0}.about-panel li{margin:7px 0}.footer{text-align:center;padding:24px 20px;border-top:1px solid var(--line);color:var(--muted);background:white}.footer strong{color:var(--green)}.hidden{display:none!important}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#163d2a;color:white;padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);z-index:30;max-width:90vw;text-align:center}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}button,input,textarea{font:inherit}button{cursor:pointer}.navbar{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav-inner{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px;font-size:1.3rem;font-weight:900;color:var(--green);text-decoration:none}.brand-mark{display:grid;place-items:center;width:42px;height:42px;background:var(--mint);border-radius:14px;font-size:24px}.nav-links{display:flex;gap:8px;flex-wrap:wrap}.nav-links button{border:0;background:transparent;color:var(--ink);padding:9px 13px;border-radius:10px;font-weight:700}.nav-links button:hover{background:var(--mint);color:var(--green)}main{max-width:1180px;margin:auto;padding:26px 22px 60px}.hero{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:25px;padding:clamp(28px,5vw,58px);border-radius:28px;background:linear-gradient(125deg,#e3f5e8,#f5fbef 65%,#d7efdf);overflow:hidden}.eyebrow{display:inline-block;background:#fff;padding:7px 12px;border-radius:999px;color:var(--green);font-size:.82rem;font-weight:800}.hero h1{font-size:clamp(2.1rem,5vw,4rem);line-height:1.08;letter-spacing:-1.5px;margin:17px 0}.hero p{max-width:620px;color:#486453;font-size:1.06rem}.hero-art{text-align:center;font-size:clamp(7rem,18vw,13rem);filter:drop-shadow(0 18px 12px #1b563025)}.btn{border:0;border-radius:12px;padding:11px 17px;font-weight:800;transition:.2s}.btn-primary{background:var(--green);color:white}.btn-primary:hover{background:#105637;transform:translateY(-1px)}.btn-light{background:var(--mint);color:var(--green)}.btn-outline{background:#fff;border:1px solid var(--line);color:var(--green)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:34px 0 18px;flex-wrap:wrap}.section-head h2{margin:0;font-size:clamp(1.5rem,3vw,2rem)}.section-head p{margin:4px 0 0;color:var(--muted)}.search-row{display:flex;gap:10px;margin-bottom:18px}.search-box{flex:1;position:relative}.search-box input{width:100%;border:1px solid var(--line);background:white;border-radius:13px;padding:14px 15px;outline:none}.search-box input:focus{border-color:var(--green2);box-shadow:0 0 0 3px #2e8b5718}.count{color:var(--muted);font-size:.9rem;margin:0 0 14px}.plant-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.plant-card{background:white;border:1px solid var(--line);border-radius:19px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0;transition:transform .2s,box-shadow .2s}.plant-card:hover{transform:translateY(-4px);box-shadow:0 18px 38px #153c251b}.plant-image{height:190px;width:100%;object-fit:cover;background:var(--mint);display:block}.plant-emoji{height:190px;display:grid;place-items:center;font-size:5rem;background:linear-gradient(135deg,#e5f5e8,#f8f6df)}.plant-body{padding:17px;display:flex;flex-direction:column;gap:7px;flex:1}.plant-body h3{margin:0;font-size:1.13rem}.scientific{color:var(--muted);font-size:.9rem;font-style:italic}.plant-body p{margin:2px 0 12px;color:#53695c;font-size:.93rem;flex:1}.card-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.card-actions .btn{padding:9px 12px;font-size:.88rem}.qr-thumb{width:48px;height:48px;object-fit:contain;border:1px solid var(--line);border-radius:8px;margin-left:auto}.detail-wrap{max-width:1000px;margin:0 auto}.back-line{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:5px 0 18px}.detail-card{background:white;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}.detail-hero{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;background:linear-gradient(130deg,#e6f5e9,#fbfdf8)}.detail-photo{width:100%;height:100%;min-height:310px;max-height:450px;object-fit:cover;background:var(--mint)}.detail-emoji{display:grid;place-items:center;min-height:310px;font-size:9rem}.detail-title{padding:clamp(22px,4vw,40px);align-self:center}.detail-title h1{font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:10px 0}.detail-title p{color:var(--muted)}.latin{font-style:italic;color:var(--green)!important;font-weight:700}.detail-content{padding:clamp(18px,4vw,35px)}.info-box{padding:20px;margin:0 0 16px;border:1px solid var(--line);border-radius:16px;background:#fcfefc}.info-box h3{margin:0 0 8px;color:var(--green);font-size:1.08rem}.info-box p{margin:0;color:#4e6456}.info-box ul{margin:8px 0 0;padding-left:22px;color:#4e6456}.detail-bottom{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding:0 clamp(18px,4vw,35px) 28px}.qr-panel{display:flex;align-items:center;gap:13px;padding:10px 14px;border:1px solid var(--line);border-radius:14px}.qr-panel img{width:95px;height:95px;object-fit:contain}.qr-panel small{display:block;color:var(--muted);max-width:200px}.empty{text-align:center;padding:40px 20px;background:white;border:1px dashed var(--line);border-radius:18px;color:var(--muted)}.about-panel{background:white;border:1px solid var(--line);padding:clamp(22px,4vw,40px);border-radius:22px}.about-panel h1{margin-top:0}.about-panel li{margin:7px 0}.footer{text-align:center;padding:24px 20px;border-top:1px solid var(--line);color:var(--muted);background:white}.footer strong{color:var(--green)}.hidden{display:none!important}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#163d2a;color:white;padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);z-index:30;max-width:90vw;text-align:center}
+
+/* Form tambah tanaman otomatis */
+.add-plant-panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3.5vw,32px);margin-bottom:24px;box-shadow:var(--shadow)}
+.add-plant-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.add-plant-head h3{margin:4px 0 0;color:var(--green);font-size:1.2rem}
+.add-plant-head p{margin:4px 0 0;color:var(--muted);font-size:.9rem}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.form-field{display:flex;flex-direction:column;gap:6px}
+.form-field.full{grid-column:1 / -1}
+.form-field label{font-size:.88rem;font-weight:800;color:var(--ink)}
+.form-field input,.form-field textarea{width:100%;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:14px;padding:11px 14px;outline:none}
+.form-field input:focus,.form-field textarea:focus{border-color:var(--green2);box-shadow:0 0 0 3px #2e8b5718}
+.form-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 
 /* GreenScan theme toggle: dark mode */
 html[data-theme="dark"]{color-scheme:dark;--green:#76d6a3;--green2:#54c78a;--mint:#203b30;--ink:#e4f3e9;--muted:#a6bcad;--paper:#101a15;--white:#17251d;--line:#2c4436;--shadow:0 12px 35px #0005;--card:#17251d;--soft:#1b2b21;--body-text:#c0d3c6;--hero-text:#c1d9c8;--nav-bg:#111d16ed;--footer-bg:#111d16}
@@ -30,7 +43,7 @@ html[data-theme="dark"] .nav-links button:hover{background:var(--mint)}
 @media(prefers-reduced-motion:no-preference){body,.navbar,.plant-card,.detail-card,.info-box,.footer{transition:background-color .22s ease,color .22s ease,border-color .22s ease}}
 
 @media(max-width:850px){.plant-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr .45fr}.detail-hero{grid-template-columns:1fr 1fr}.detail-photo,.detail-emoji{min-height:280px}}
-@media(max-width:590px){.nav-inner{align-items:flex-start;flex-direction:column;padding:12px 16px}.nav-links{width:100%}.nav-links button{padding:7px 10px}main{padding:17px 14px 40px}.hero{grid-template-columns:1fr;padding:25px}.hero-art{font-size:6rem;grid-row:1}.plant-grid{grid-template-columns:1fr}.plant-image,.plant-emoji{height:210px}.section-head{align-items:flex-start;flex-direction:column}.search-row{flex-direction:column}.detail-hero{grid-template-columns:1fr}.detail-photo,.detail-emoji{height:245px;min-height:245px}.detail-title{padding:23px}.qr-panel{width:100%}.qr-panel small{max-width:none}}
+@media(max-width:590px){.nav-inner{align-items:flex-start;flex-direction:column;padding:12px 16px}.nav-links{width:100%}.nav-links button{padding:7px 10px}main{padding:17px 14px 40px}.hero{grid-template-columns:1fr;padding:25px}.hero-art{font-size:6rem;grid-row:1}.plant-grid{grid-template-columns:1fr}.plant-image,.plant-emoji{height:210px}.section-head{align-items:flex-start;flex-direction:column}.search-row,.form-grid{grid-template-columns:1fr;flex-direction:column}.detail-hero{grid-template-columns:1fr}.detail-photo,.detail-emoji{height:245px;min-height:245px}.detail-title{padding:23px}.qr-panel{width:100%}.qr-panel small{max-width:none}}
 .photo-source{margin:0 0 10px;font-size:.82rem}.photo-source a{color:#176b45;font-weight:700;text-decoration:none}.photo-source a:hover{text-decoration:underline}
 
 /* GREENSCAN MODERN BOTANICAL PREMIUM */
@@ -71,14 +84,65 @@ html[data-theme="dark"] .btn-outline{background:#19271e;color:#a9dcb5;border-col
 @media(max-width:850px){.hero{min-height:330px}.detail-photo{min-height:300px}}
 @media(max-width:590px){main{padding:17px 14px 42px}.hero{border-radius:25px;padding:26px 23px}.hero h1{font-size:2.45rem;letter-spacing:-1.5px}.hero-art{font-size:6.2rem}.plant-grid{gap:17px}.plant-image,.plant-emoji{height:225px}.detail-card{border-radius:22px}.detail-title{padding:25px}.detail-content{padding:17px}.info-box{padding:19px}}
 @media(prefers-reduced-motion:reduce){.hero-art{animation:none}*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
-
 </style>
 </head>
 <body>
-<header class="navbar"><div class="nav-inner"><a class="brand" href="#" onclick="kembaliKeMenu();return false"><span class="brand-mark">🌿</span> GreenScanEmHa</a><nav class="nav-links" aria-label="Navigasi utama"><button onclick="kembaliKeMenu()">🏠 Beranda</button><button onclick="fokusPencarian()">🔎 Cari Tumbuhan</button><button onclick="bukaTentang()">ℹ️ Tentang</button><button id="themeToggle" class="theme-toggle" type="button" onclick="toggleTema()" aria-label="Aktifkan mode gelap">🌙 Mode Gelap</button></nav></div></header>
+<header class="navbar"><div class="nav-inner"><a class="brand" href="#" onclick="kembaliKeMenu();return false"><span class="brand-mark">🌿</span> GreenScanEmHa</a><nav class="nav-links" aria-label="Navigasi utama"><button onclick="kembaliKeMenu()">🏠 Beranda</button><button onclick="fokusPencarian()">🔎 Cari Tumbuhan</button><button onclick="toggleFormTambah()">➕ Tambah Tanaman</button><button onclick="bukaTentang()">ℹ️ Tentang</button><button id="themeToggle" class="theme-toggle" type="button" onclick="toggleTema()" aria-label="Aktifkan mode gelap">🌙 Mode Gelap</button></nav></div></header>
 <main>
 <section id="menuPage">
-<div class="hero"><div><span class="eyebrow">🌱 Kenali alam lebih dekat</span><h1>🌴 Ensiklopedia Digital Tumbuhan.</h1><p>Jelajahi koleksi tumbuhan SMK Miftahul Hikmah. Cari nama tanaman, pelajari ciri-cirinya, dan gunakan QR code unik untuk membuka informasi tumbuhan secara langsung.</p><button class="btn btn-primary" onclick="fokusPencarian()">Jelajahi Tumbuhan ↓</button></div><div class="hero-art" aria-hidden="true">🪴</div></div>
+<div class="hero"><div><span class="eyebrow">🌱 Kenali alam lebih dekat</span><h1>🌴 Ensiklopedia Digital Tumbuhan.</h1><p>Jelajahi koleksi tumbuhan SMK Miftahul Hikmah. Cari nama tanaman, pelajari ciri-cirinya, dan gunakan QR code unik untuk membuka informasi tumbuhan secara langsung.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary" onclick="fokusPencarian()">Jelajahi Tumbuhan ↓</button><button class="btn btn-light" onclick="toggleFormTambah()">➕ Tambah Tanaman Otomatis</button></div></div><div class="hero-art" aria-hidden="true">🪴</div></div>
+
+<div id="addPlantPanel" class="add-plant-panel hidden">
+  <div class="add-plant-head">
+    <div>
+      <span class="eyebrow">⚡ Generator Otomatis</span>
+      <h3>Tambah Tanaman Baru ke Koleksi</h3>
+      <p>ID tautan, QR code, emoji bawaan, dan data pelengkap dibuat otomatis jika dikosongkan.</p>
+    </div>
+    <button type="button" class="btn btn-light" onclick="toggleFormTambah()">✕ Tutup</button>
+  </div>
+  <form id="addPlantForm" onsubmit="handleTambahTanaman(event)">
+    <div class="form-grid">
+      <div class="form-field">
+        <label for="plantNama">Nama Tumbuhan *</label>
+        <input id="plantNama" type="text" placeholder="Contoh: Lidah Buaya" required>
+      </div>
+      <div class="form-field">
+        <label for="plantIlmiah">Nama Ilmiah (opsional)</label>
+        <input id="plantIlmiah" type="text" placeholder="Otomatis jika dikosongkan">
+      </div>
+      <div class="form-field">
+        <label for="plantEmoji">Emoji (opsional)</label>
+        <input id="plantEmoji" type="text" maxlength="4" placeholder="Otomatis: 🌿">
+      </div>
+      <div class="form-field">
+        <label for="plantFoto">URL Foto (opsional)</label>
+        <input id="plantFoto" type="url" placeholder="https://... (opsional)">
+      </div>
+      <div class="form-field full">
+        <label for="plantDeskripsi">Deskripsi Singkat *</label>
+        <textarea id="plantDeskripsi" rows="2" placeholder="Jelaskan secara singkat tanaman ini..." required></textarea>
+      </div>
+      <div class="form-field full">
+        <label for="plantCiri">Ciri-Ciri Utama (satu ciri per baris, opsional)</label>
+        <textarea id="plantCiri" rows="3" placeholder="Daun tebal berwarna hijau&#10;Tumbuh di area hangat"></textarea>
+      </div>
+      <div class="form-field">
+        <label for="plantManfaat">Manfaat (opsional)</label>
+        <input id="plantManfaat" type="text" placeholder="Otomatis jika dikosongkan">
+      </div>
+      <div class="form-field">
+        <label for="plantPerawatan">Cara Perawatan (opsional)</label>
+        <input id="plantPerawatan" type="text" placeholder="Otomatis jika dikosongkan">
+      </div>
+    </div>
+    <div class="form-actions">
+      <button type="submit" class="btn btn-primary">✨ Simpan &amp; Buat QR Otomatis</button>
+      <button type="button" class="btn btn-outline" onclick="resetTanamanTambahan()">Reset Tanaman Tambahan</button>
+    </div>
+  </form>
+</div>
+
 <div class="section-head"><div><h2>🌳 Macam-Macam Tumbuhan SMK Miftahul Hikmah</h2><p>Temukan informasi tanaman di sekolah kami.</p></div></div>
 <div class="search-row"><div class="search-box"><input id="searchInput" type="search" placeholder="Cari nama tumbuhan atau nama ilmiah..." oninput="cariTumbuhan()" aria-label="Cari tumbuhan"></div><button class="btn btn-light" onclick="resetPencarian()">Reset</button></div>
 <p class="count" id="plantCount"></p><div id="plantGrid" class="plant-grid"></div><div id="emptySearch" class="empty hidden">🌱 Tumbuhan tidak ditemukan. Coba kata kunci lain.</div>
@@ -93,7 +157,8 @@ html[data-theme="dark"] .btn-outline{background:#19271e;color:#a9dcb5;border-col
 </footer>
 <div id="toast" class="toast hidden" role="status"></div>
 <script>
-const tumbuhan = [
+const STORAGE_KEY = 'greenscan_custom_plants_v1';
+const tumbuhanBawaan = [
 {id:'sawo',nama:'Pohon Sawo',ilmiah:'Manilkara zapota',emoji:'🥭',sumberFoto:'https://www.halodoc.com/artikel/kaya-akan-serat-ini-manfaat-sawo-untuk-kesehatan?srsltid=AU7gw4WeNvWID8lZMUpB2CRtsI8WefaJNABIuIXgbgZJbTOBgEotc-2X',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Manilkara_Zapota.jpg?width=900',deskripsi:'Sawo merupakan pohon buah tropis yang menghasilkan buah berkulit cokelat dengan daging buah manis saat matang.',ciri:['Daun hijau mengilap dan tumbuh rapat.','Buah berbentuk bulat atau lonjong dengan kulit cokelat.','Menyukai daerah hangat dan mendapat sinar matahari.'],manfaat:'Buahnya dapat dimakan saat matang dan menjadi sumber serat. Pohonnya juga dapat memberi keteduhan.',perawatan:'Tanam di tanah yang memiliki drainase baik, beri sinar matahari cukup, siram saat tanah mulai kering, dan tambahkan kompos secukupnya.'},
 {id:'klengkeng',nama:'Pohon Klengkeng',ilmiah:'Dimocarpus longan',emoji:'🍈',sumberFoto:'https://www.tanamanmart.com/kelengkeng-buah-kelengkeng/',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Dimocarpus%20longan%20fruits.jpg?width=900',deskripsi:'Klengkeng atau kelengkeng adalah pohon buah tropis yang menghasilkan buah kecil berkulit cokelat dengan daging buah bening.',ciri:['Daun majemuk berwarna hijau.','Buah tumbuh bergerombol.','Daging buah bening dengan biji berwarna gelap.'],manfaat:'Buahnya dikonsumsi segar atau diolah menjadi berbagai makanan dan minuman.',perawatan:'Pilih lokasi cerah, gunakan tanah subur dengan drainase baik, siram teratur terutama saat muda, dan pangkas cabang kering.'},
 {id:'mangga',nama:'Pohon Mangga',ilmiah:'Mangifera indica',emoji:'🥭',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Mangoes_%28Magnifera_indica%29_from_India.jpg?width=900',deskripsi:'Mangga adalah pohon buah tropis yang banyak ditanam di pekarangan dan kebun.',ciri:['Daun memanjang dan tumbuh pada ranting.','Buah memiliki bentuk, warna, dan rasa yang beragam menurut varietas.','Pohon dapat tumbuh besar dan rindang.'],manfaat:'Buah mangga dapat dimakan segar serta mengandung vitamin dan serat.',perawatan:'Tanam di tempat terbuka yang mendapat matahari, hindari genangan air, siram saat diperlukan, dan pangkas cabang yang sakit.'},
@@ -116,11 +181,97 @@ const tumbuhan = [
 ,{id:'pohon-pule',nama:'Pohon Pule',ilmiah:'Alstonia scholaris',emoji:'🌳',sumberFoto:'https://www.facebook.com/hutanairlingkungan/posts/pohon-pule-penyejuk-penenang-dan-penjaga-keseimbangan-alampohon-pule-alstonia-sc/1286042480198093/',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Alstonia%20scholaris.jpg?width=900',deskripsi:'Pohon pule adalah pohon tropis yang dapat tumbuh tinggi dan memiliki tajuk rindang. Pohon ini dikenal dengan daun yang tumbuh berkarang pada cabang serta bunga kecil berwarna putih kehijauan.',ciri:['Batang berkayu dan dapat tumbuh tinggi.','Daun berbentuk lonjong, biasanya berkumpul melingkar pada ruas cabang.','Bunga kecil berwarna putih kehijauan dan dapat beraroma.'],manfaat:'Sering ditanam sebagai pohon peneduh dan penghijauan. Pemanfaatan bagian tanaman untuk obat tradisional perlu kehati-hatian dan saran tenaga ahli.',perawatan:'Tanam di area yang cukup luas dengan sinar matahari, gunakan tanah berdrainase baik, siram secara teratur ketika masih muda, dan beri ruang agar tajuk dapat berkembang.',catatan:'Nama pule umumnya merujuk pada Alstonia scholaris, tetapi pastikan ciri daun dan batang tanaman asli sebelum memastikan identifikasi.'}
 ,{id:'pohon-cabai',nama:'Pohon Cabai',ilmiah:'Capsicum annuum (identifikasi awal)',emoji:'🌶️',sumberFoto:'https://commons.wikimedia.org/wiki/File:Chilli_pepper_plant.jpg',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Chilli_pepper_plant.jpg?width=900',deskripsi:'Cabai merupakan tanaman yang umumnya tumbuh sebagai herba atau perdu kecil bercabang, bukan pohon berkayu besar. Tanaman ini menghasilkan buah dengan bentuk, ukuran, dan tingkat kepedasan yang beragam.',ciri:['Batang tumbuh tegak dan bercabang.','Daunnya tunggal, berwarna hijau, dan umumnya berbentuk oval atau meruncing.','Bunganya kecil berwarna putih; buahnya dapat berwarna hijau saat muda lalu merah, oranye, atau warna lain ketika matang.'],manfaat:'Buah cabai digunakan sebagai bumbu masakan untuk memberikan rasa pedas dan aroma. Cabai juga mengandung vitamin, termasuk vitamin C, dengan kandungan yang berbeda menurut jenis dan tingkat kematangan.',perawatan:'Tanam di tempat yang mendapat sinar matahari cukup. Gunakan tanah gembur dan subur dengan drainase baik, siram secukupnya secara teratur tanpa membuat tanah tergenang, berikan kompos, dan periksa daun serta buah secara berkala.',catatan:'Nama “cabai” mencakup beberapa jenis dalam genus Capsicum. Capsicum annuum digunakan sebagai identifikasi awal; pastikan jenis cabai di sekolah dengan mencocokkan bentuk tanaman dan buahnya.'}
 ,{id:'taiwan-beauty',nama:'Bunga Taiwan Beauty (Taiwan Ungu)',ilmiah:'Cuphea hyssopifolia',emoji:'💜',sumberFoto:'https://commons.wikimedia.org/wiki/File:Taiwan_beauty_(Cuphea_hyssopifolia).jpg',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Taiwan%20beauty%20%28Cuphea%20hyssopifolia%29.jpg?width=900',deskripsi:'Taiwan Beauty atau Bunga Taiwan Ungu adalah tanaman hias berupa semak kecil yang selalu hijau. Tanaman ini memiliki daun mungil dan bunga kecil yang dapat berwarna ungu, merah muda, atau putih.',ciri:['Tumbuh rimbun dengan banyak cabang kecil.','Daunnya kecil, hijau, dan berbentuk lonjong hingga lanset.','Bunganya berukuran kecil dan muncul di antara daun, umumnya berwarna ungu atau merah muda.'],manfaat:'Digunakan sebagai tanaman hias, tanaman pembatas taman, dan penutup tanah karena pertumbuhannya yang rimbun serta bunganya yang menarik.',perawatan:'Dapat ditanam di tempat yang mendapat sinar matahari penuh hingga setengah teduh. Gunakan media tanam subur dengan drainase baik, jaga tanah tetap lembap tetapi tidak becek, dan pangkas ringan untuk mempertahankan bentuk yang rapi.',catatan:'Taiwan Beauty dikenal dengan nama ilmiah Cuphea hyssopifolia dan juga disebut Mexican heather atau false heather.'}
-
 ];
+
+function muatTanamanTambahan(){
+  try{
+    const raw=localStorage.getItem(STORAGE_KEY);
+    const parsed=raw?JSON.parse(raw):[];
+    return Array.isArray(parsed)?parsed:[];
+  }catch(_){return [];}
+}
+
+function simpanTanamanTambahan(list){
+  try{localStorage.setItem(STORAGE_KEY,JSON.stringify(list));}catch(_){}
+}
+
+let tumbuhan = [...tumbuhanBawaan, ...muatTanamanTambahan()];
+
+function buatSlugUnik(nama){
+  const dasar=(String(nama||'tumbuhan').toLocaleLowerCase('id').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''))||'tumbuhan';
+  if(!tumbuhan.some(item=>item.id===dasar))return dasar;
+  let i=2;
+  while(tumbuhan.some(item=>item.id===`${dasar}-${i}`))i++;
+  return `${dasar}-${i}`;
+}
+
+function tambahTumbuhanOtomatis(input={}){
+  const nama=String(input.nama||'').trim();
+  if(!nama)return null;
+  const id=input.id&&!tumbuhan.some(x=>x.id===input.id)?String(input.id):buatSlugUnik(nama);
+  const ciriList=Array.isArray(input.ciri)
+    ?input.ciri.map(c=>String(c).trim()).filter(Boolean)
+    :String(input.ciri||'').split(/\r?\n/).map(c=>c.trim()).filter(Boolean);
+
+  const itemBaru={
+    id,
+    nama,
+    ilmiah:(String(input.ilmiah||'').trim())||`${nama} (perlu konfirmasi ilmiah)`,
+    emoji:(String(input.emoji||'').trim())||'🌿',
+    foto:(String(input.foto||'').trim())||'',
+    sumberFoto:(String(input.sumberFoto||'').trim())||'',
+    deskripsi:(String(input.deskripsi||'').trim())||`${nama} merupakan koleksi tumbuhan yang ditambahkan ke GreenScan.`,
+    ciri:ciriList.length?ciriList:['Memiliki daun dan batang khas sesuai jenisnya.','Tumbuh di lingkungan yang sesuai dengan kebutuhan tanamannya.'],
+    manfaat:(String(input.manfaat||'').trim())||'Menambah keragaman tanaman serta mendukung penghijauan dan edukasi lingkungan.',
+    perawatan:(String(input.perawatan||'').trim())||'Letakkan di cahaya yang sesuai, gunakan media berdrainase baik, dan siram secara teratur.'
+  };
+
+  tumbuhan.push(itemBaru);
+  simpanTanamanTambahan([...muatTanamanTambahan(), itemBaru]);
+  return itemBaru;
+}
+
+function toggleFormTambah(){
+  kembaliKeMenu();
+  const panel=$('addPlantPanel');
+  if(!panel)return;
+  panel.classList.toggle('hidden');
+  if(!panel.classList.contains('hidden')){
+    panel.scrollIntoView({behavior:'smooth',block:'start'});
+    setTimeout(()=>$('plantNama')?.focus(),80);
+  }
+}
+
+function handleTambahTanaman(event){
+  event.preventDefault();
+  const baru=tambahTumbuhanOtomatis({
+    nama:$('plantNama').value,
+    ilmiah:$('plantIlmiah').value,
+    emoji:$('plantEmoji').value,
+    foto:$('plantFoto').value,
+    deskripsi:$('plantDeskripsi').value,
+    ciri:$('plantCiri').value,
+    manfaat:$('plantManfaat').value,
+    perawatan:$('plantPerawatan').value
+  });
+  if(!baru){showToast('Masukkan nama tumbuhan terlebih dahulu.');return;}
+  $('addPlantForm').reset();
+  $('addPlantPanel').classList.add('hidden');
+  renderMenu();
+  showToast(`🌿 "${baru.nama}" berhasil ditambahkan otomatis!`);
+}
+
+function resetTanamanTambahan(){
+  localStorage.removeItem(STORAGE_KEY);
+  tumbuhan=[...tumbuhanBawaan];
+  renderMenu();
+  showToast('Tanaman tambahan dihapus; kembali ke data bawaan.');
+}
+
 const $ = id => document.getElementById(id);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 function urlTumbuhan(item){const url=new URL(window.location.href);url.hash='';url.searchParams.set('tumbuhan',item.id);return url.href;}
+function urlMenu(){const url=new URL(window.location.href);url.search='';url.hash='';return url.href;}
 function qrUrl(url,size=150){return 'https://api.qrserver.com/v1/create-qr-code/?size='+size+'x'+size+'&data='+encodeURIComponent(url);}
 function imageMarkup(item,cls='plant-image'){return `<img class="${cls}" src="${esc(item.foto)}" alt="Foto ${esc(item.nama)}" loading="lazy" onerror="this.onerror=null;this.outerHTML='<div class=\'plant-emoji\' role=\'img\' aria-label=\'Ilustrasi ${esc(item.nama)}\'>${item.emoji}</div>'">`;}
 function renderMenu(list=tumbuhan){$('plantGrid').innerHTML=list.map(t=>`<article class="plant-card">${imageMarkup(t)}<div class="plant-body"><h3>${esc(t.nama)}</h3><div class="scientific">${esc(t.ilmiah)}</div><p>${esc(t.deskripsi)}</p>${t.sumberFoto?`<p class="photo-source"><a href="${esc(t.sumberFoto)}" target="_blank" rel="noopener noreferrer">Lihat sumber foto ↗</a></p>`:''}<div class="card-actions"><button class="btn btn-primary" onclick="bukaDetail('${t.id}')">Lihat Detail</button><button class="btn btn-light" onclick="tampilkanQR('${t.id}')">QR Code</button><img class="qr-thumb" src="${qrUrl(urlTumbuhan(t),100)}" alt="QR ${esc(t.nama)}" loading="lazy"></div></div></article>`).join('');$('plantCount').textContent=`Menampilkan ${list.length} dari ${tumbuhan.length} tumbuhan`;$('emptySearch').classList.toggle('hidden',list.length!==0);}
@@ -152,7 +303,7 @@ function tampilkanHalaman(name){$('menuPage').classList.toggle('hidden',name!=='
 function bukaDetail(id,updateHistory=true){const t=tumbuhan.find(item=>item.id===id);if(!t){kembaliKeMenu();return;}
 tampilkanHalaman('detail');
 if(updateHistory){history.pushState({page:'detail',id},'',urlTumbuhan(t));}
-$('detailContent').innerHTML=`<div class="detail-card"><div class="detail-hero">${t.foto?`<img class="detail-photo" src="${esc(t.foto)}" alt="Foto ${esc(t.nama)}" onerror="this.onerror=null;this.outerHTML='<div class=\'detail-emoji\'>${t.emoji}</div>'"><div class="detail-title">`: `<div class="detail-emoji">${t.emoji}</div><div class="detail-title">`}<h1>${esc(t.nama)}</h1><p class="latin">${esc(t.ilmiah)}</p>${t.sumberFoto?`<p class="photo-source"><a href="${esc(t.sumberFoto)}" target="_blank" rel="noopener noreferrer">Sumber foto ↗</a></p>`:''}</div></div><div class="detail-content"><div class="info-box"><h3>Deskripsi</h3><p>${esc(t.deskripsi)}</p></div><div class="info-box"><h3>Ciri-Ciri Utama</h3><ul>${t.ciri.map(c=>`<li>${esc(c)}</li>`).join('')}</ul></div><div class="info-box"><h3>Manfaat</h3><p>${esc(t.manfaat)}</p></div><div class="info-box"><h3>Cara Perawatan</h3><p>${esc(t.perawatan)}</p></div>${t.catatan?`<div class="info-box"><h3>Catatan Identifikasi</h3><p>${esc(t.catatan)}</p></div>`:''}</div><div class="detail-bottom"><div class="qr-panel"><img src="${qrUrl(urlTumbuhan(t),120)}" alt="QR ${esc(t.nama)}" loading="lazy"><div><strong>QR Code Tanaman</strong><small>Pindai untuk membuka halaman ini langsung di ponsel.</small></div></div><button class="btn btn-primary" onclick="cetakQR('${t.id}')">🖨️ Cetak QR Code</button></div></div>`;}
+$('detailContent').innerHTML=`<div class="detail-card"><div class="detail-hero">${t.foto?`<img class="detail-photo" src="${esc(t.foto)}" alt="Foto ${esc(t.nama)}" onerror="this.onerror=null;this.outerHTML='<div class=\'detail-emoji\'>${t.emoji}</div>'"><div class="detail-title">`: `<div class="detail-emoji">${t.emoji}</div><div class="detail-title">`}<h1>${esc(t.nama)}</h1><p class="latin">${esc(t.ilmiah)}</p>${t.sumberFoto?`<p class="photo-source"><a href="${esc(t.sumberFoto)}" target="_blank" rel="noopener noreferrer">Sumber foto ↗</a></p>`:''}</div></div><div class="detail-content"><div class="info-box"><h3>Deskripsi</h3><p>${esc(t.deskripsi)}</p></div><div class="info-box"><h3>Ciri-Ciri Utama</h3><ul>${t.ciri.map(c=>`<li>${esc(c)}</li>`).join('')}</ul></div><div class="info-box"><h3>Manfaat</h3><p>${esc(t.manfaat)}</p></div><div class="info-box"><h3>Cara Perawatan</h3><p>${esc(t.perawatan)}</p></div>${t.catatan?`<div class="info-box"><h3>Catatan Identifikasi</h3><p>${esc(t.catatan)}</p></div>`:''}</div><div class="detail-bottom"><div class="qr-panel"><img src="${qrUrl(urlTumbuhan(t),120)}" alt="QR ${esc(t.nama)}" loading="lazy"><div><strong>QR Code Tanaman</strong><small>Pindai untuk membuka halaman ini langsung di ponsel.</small></div></div><div class="qr-actions"><button class="btn btn-primary" onclick="cetakQR('${t.id}')">🖨️ Cetak QR Code</button><button class="btn btn-light" onclick="kembaliKeMenu()">🏠 Kembali ke Menu</button></div></div></div>`;}
 function tampilkanQR(id){
     const t=tumbuhan.find(item=>item.id===id);
     if(!t)return;
@@ -198,7 +349,8 @@ function tampilkanQR(id){
 
             <div class="qr-actions">
                 <button class="btn btn-primary" onclick="cetakQR('${t.id}')">🖨️ Cetak QR Code</button>
-                <button class="btn btn-light" onclick="bukaDetail('${t.id}')">Lihat Detail Tumbuhan</button>
+                <button class="btn btn-light" onclick="bukaDetail('${t.id}')">← Kembali ke Detail Tanaman</button>
+                <button class="btn btn-outline" onclick="kembaliKeMenu()">🏠 Kembali ke Menu</button>
             </div>
 
             <div class="qr-footer">
@@ -242,6 +394,8 @@ function tampilkanQR(id){
 function cetakQR(id){
     const t=tumbuhan.find(item=>item.id===id);
     if(!t)return;
+    const detailLink=urlTumbuhan(t);
+    const menuLink=urlMenu();
     const w=window.open('','_blank');
     if(!w){showToast('Izinkan pop-up browser untuk mencetak QR Code.');return;}
 
@@ -253,7 +407,12 @@ function cetakQR(id){
         <title>QR Code - ${esc(t.nama)}</title>
         <style>
             *{box-sizing:border-box}
-            body{margin:0;padding:30px;font-family:Arial, sans-serif;color:#183b2b;background:#f3f8f3;text-align:center}
+            body{margin:0;padding:24px;font-family:Arial, sans-serif;color:#183b2b;background:#f3f8f3;text-align:center}
+            .nav-bar{max-width:620px;margin:0 auto 16px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+            .nav-btn{border:0;border-radius:999px;padding:10px 16px;font-size:13px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+            .btn-print{background:#176b45;color:#fff}
+            .btn-detail{background:#e1f3e6;color:#174d34}
+            .btn-menu{background:#fff;color:#176b45;border:1px solid #cfe5d5}
             .sheet{max-width:620px;margin:0 auto;padding:34px 28px;border:2px solid #cfe5d5;border-radius:24px;background:#fff}
             .brand{font-size:27px;font-weight:900;color:#176b45;margin-bottom:5px}
             .tagline{font-size:10px;letter-spacing:2px;color:#789082;font-weight:bold}
@@ -269,10 +428,15 @@ function cetakQR(id){
             .instruction{margin:18px 0;color:#587363;font-size:13px}
             .foot{margin-top:25px;padding-top:13px;border-top:1px solid #d6e9da;color:#789082;font-size:11px}
             @page{size:A4;margin:15mm}
-            @media print{body{padding:0;background:#fff}.sheet{border:1px solid #cfe5d5;box-shadow:none;break-inside:avoid}}
+            @media print{body{padding:0;background:#fff}.nav-bar{display:none!important}.sheet{border:1px solid #cfe5d5;box-shadow:none;break-inside:avoid}}
         </style>
     </head>
     <body>
+        <div class="nav-bar">
+            <button type="button" class="nav-btn btn-print" onclick="window.print()">🖨️ Cetak QR Code</button>
+            <a class="nav-btn btn-detail" href="${esc(detailLink)}" onclick="if(window.opener&&!window.opener.closed){window.opener.focus();window.opener.bukaDetail('${esc(t.id)}');window.close();return false;}">← Kembali ke Detail Tanaman</a>
+            <a class="nav-btn btn-menu" href="${esc(menuLink)}" onclick="if(window.opener&&!window.opener.closed){window.opener.focus();window.opener.kembaliKeMenu();window.close();return false;}">🏠 Kembali ke Menu</a>
+        </div>
         <main class="sheet">
             <div class="brand">🌿 GreenScan</div>
             <div class="tagline">ENSIKLOPEDIA TUMBUHAN DIGITAL</div>
@@ -284,7 +448,7 @@ function cetakQR(id){
             <h1>QR Code GreenScan 🌿</h1>
             <p class="author">Disusun oleh <strong>Yesti Oktavia Ningrum</strong></p>
             <div class="plant">${t.emoji} ${esc(t.nama)}</div>
-            <div class="qr-box"><img src="${qrUrl(urlTumbuhan(t),350)}" alt="QR Code ${esc(t.nama)}"></div>
+            <div class="qr-box"><img src="${qrUrl(detailLink,350)}" alt="QR Code ${esc(t.nama)}"></div>
             <p class="instruction">Pindai QR Code untuk menjelajahi informasi tumbuhan ini.</p>
             <div class="foot">Kenali Tumbuhan, Jaga Lingkungan · GreenScanEmHa © 2026</div>
         </main>
@@ -311,4 +475,3 @@ window.addEventListener('DOMContentLoaded',()=>{inisialisasiTema();$('year').tex
 </script>
 </body>
 </html>
-```[cite: 1]
